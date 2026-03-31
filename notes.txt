@@ -1,0 +1,6 @@
+Initial lab setup complete.
+
+Next steps:
+- Class onboarding
+- Begin cybersecurity tooling
+- Build lab architecture
