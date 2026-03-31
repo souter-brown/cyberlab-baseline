@@ -22,3 +22,13 @@ C:\CyberLab\
 
 ## Notes
 This repository tracks the baseline configuration of my CyberLab environment.
+
+## Wireshark - Initial Exploration
+
+- Installed Wireshark
+- Captured live network traffic
+- Observed DNS queries (domain resolution)
+- Observed TLS encrypted traffic
+
+### Key Insight
+Most modern web traffic is encrypted. DNS queries still reveal destination domains.
