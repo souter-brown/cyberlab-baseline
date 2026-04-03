@@ -1,0 +1,23 @@
+# Private / sensitive files
+
+private-*.txt
+*.secret
+*.local
+
+# Python
+
+**pycache**/
+*.pyc
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
